@@ -1,2 +1,2 @@
-[test2 patientSafe app](app://com.patientsafesolutions.patienttouchcommunications4/splash/ui/login/LoginActivity)
+[test2 patientSafe app](http://com.patientsafesolutions.patienttouchcommunications4/splash/ui/login/LoginActivity)
 
